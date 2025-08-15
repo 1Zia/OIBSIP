@@ -1,0 +1,52 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pizza Base -->
+  <circle cx="200" cy="200" r="180" fill="#FFC278" />
+  <circle cx="200" cy="200" r="160" fill="#FFDFB0" />
+  
+  <!-- Pizza Sauce -->
+  <circle cx="200" cy="200" r="150" fill="#E53935" />
+  
+  <!-- Pizza Cheese -->
+  <circle cx="200" cy="200" r="140" fill="#FFF59D" />
+  
+  <!-- Toppings Section Dividers -->
+  <path d="M200 60L200 340" stroke="#E5A14D" stroke-width="2" />
+  <path d="M60 200L340 200" stroke="#E5A14D" stroke-width="2" />
+  <path d="M130 130L270 270" stroke="#E5A14D" stroke-width="2" />
+  <path d="M130 270L270 130" stroke="#E5A14D" stroke-width="2" />
+  
+  <!-- Different Toppings in Each Section -->
+  <!-- Section 1: Pepperoni -->
+  <circle cx="150" cy="150" r="15" fill="#C62828" />
+  <circle cx="120" cy="120" r="15" fill="#C62828" />
+  <circle cx="170" cy="120" r="15" fill="#C62828" />
+  
+  <!-- Section 2: Mushrooms -->
+  <ellipse cx="250" cy="150" rx="20" ry="15" fill="#BCAAA4" />
+  <ellipse cx="230" cy="120" rx="20" ry="15" fill="#BCAAA4" />
+  <ellipse cx="280" cy="120" rx="20" ry="15" fill="#BCAAA4" />
+  
+  <!-- Section 3: Bell Peppers -->
+  <path d="M150 250C150 250 140 230 160 220C180 210 190 230 180 250C170 270 150 250 150 250Z" fill="#7CB342" />
+  <path d="M120 280C120 280 110 260 130 250C150 240 160 260 150 280C140 300 120 280 120 280Z" fill="#7CB342" />
+  
+  <!-- Section 4: Olives -->
+  <circle cx="250" cy="250" r="12" fill="#424242" />
+  <circle cx="250" cy="250" r="6" fill="#BDBDBD" />
+  <circle cx="280" cy="280" r="12" fill="#424242" />
+  <circle cx="280" cy="280" r="6" fill="#BDBDBD" />
+  
+  <!-- Chef Hat and Tools -->
+  <path d="M320 50C320 50 340 60 340 80C340 100 320 110 320 110L280 110C280 110 260 100 260 80C260 60 280 50 280 50C280 50 290 30 300 30C310 30 320 50 320 50Z" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="2" />
+  
+  <!-- Spoon -->
+  <rect x="340" y="200" width="10" height="60" rx="5" fill="#BDBDBD" />
+  <circle cx="345" cy="180" r="20" fill="#BDBDBD" />
+  
+  <!-- Customize Text -->
+  <path d="M120 350H130L140 370H150L140 350H150V340H120V350Z" fill="#FF5A5F" />
+  <path d="M160 340C150 340 150 350 150 355C150 360 150 370 160 370C170 370 170 360 170 355C170 350 170 340 160 340Z" fill="#FF5A5F" />
+  <path d="M180 340V370H210V360H190V340H180Z" fill="#FF5A5F" />
+  <path d="M220 340V370H250V360H230V340H220Z" fill="#FF5A5F" />
+  <path d="M260 340V350H270V370H280V350H290V340H260Z" fill="#FF5A5F" />
+</svg>

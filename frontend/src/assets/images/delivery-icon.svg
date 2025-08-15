@@ -1,0 +1,42 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Delivery Vehicle -->
+  <rect x="50" y="200" width="200" height="100" rx="20" fill="#FF5A5F" />
+  <rect x="250" y="220" width="100" height="80" rx="10" fill="#FF5A5F" />
+  <rect x="50" y="180" width="120" height="20" fill="#FF5A5F" />
+  
+  <!-- Windows -->
+  <rect x="70" y="220" width="60" height="40" rx="5" fill="#B3E5FC" />
+  <rect x="150" y="220" width="60" height="40" rx="5" fill="#B3E5FC" />
+  <rect x="270" y="230" width="60" height="30" rx="5" fill="#B3E5FC" />
+  
+  <!-- Wheels -->
+  <circle cx="100" cy="300" r="30" fill="#424242" />
+  <circle cx="100" cy="300" r="15" fill="#BDBDBD" />
+  <circle cx="300" cy="300" r="30" fill="#424242" />
+  <circle cx="300" cy="300" r="15" fill="#BDBDBD" />
+  <circle cx="200" cy="300" r="30" fill="#424242" />
+  <circle cx="200" cy="300" r="15" fill="#BDBDBD" />
+  
+  <!-- Pizza Box on Top -->
+  <rect x="270" y="170" width="60" height="50" rx="5" fill="#FFCCBC" />
+  <rect x="280" y="180" width="40" height="30" rx="2" fill="#FFAB91" />
+  <path d="M280 195H320" stroke="#E64A19" stroke-width="2" />
+  
+  <!-- Road -->
+  <rect x="0" y="330" width="400" height="20" fill="#78909C" />
+  <rect x="20" y="340" width="40" height="5" fill="#FFFFFF" />
+  <rect x="100" y="340" width="40" height="5" fill="#FFFFFF" />
+  <rect x="180" y="340" width="40" height="5" fill="#FFFFFF" />
+  <rect x="260" y="340" width="40" height="5" fill="#FFFFFF" />
+  <rect x="340" y="340" width="40" height="5" fill="#FFFFFF" />
+  
+  <!-- Speed Lines -->
+  <path d="M350 240L380 240" stroke="#BDBDBD" stroke-width="3" stroke-linecap="round" />
+  <path d="M340 260L370 260" stroke="#BDBDBD" stroke-width="3" stroke-linecap="round" />
+  <path d="M345 280L375 280" stroke="#BDBDBD" stroke-width="3" stroke-linecap="round" />
+  
+  <!-- Pizza Logo -->
+  <circle cx="150" cy="150" r="30" fill="#FFC278" />
+  <path d="M135 150L150 130L165 150L150 170L135 150Z" fill="#E53935" />
+  <path d="M150 140L155 150L150 160L145 150L150 140Z" fill="#FFF59D" />
+</svg>

@@ -1,0 +1,20 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pizza Slice -->
+  <path d="M200 20L380 380H20L200 20Z" fill="#FFC278" />
+  <path d="M200 50L350 350H50L200 50Z" fill="#FFDFB0" />
+  <path d="M200 80L320 320H80L200 80Z" fill="#E53935" />
+  <path d="M200 100L300 300H100L200 100Z" fill="#FFF59D" />
+  
+  <!-- Pepperoni Slices -->
+  <circle cx="200" cy="150" r="15" fill="#C62828" />
+  <circle cx="160" cy="200" r="15" fill="#C62828" />
+  <circle cx="240" cy="200" r="15" fill="#C62828" />
+  <circle cx="180" cy="250" r="15" fill="#C62828" />
+  <circle cx="220" cy="250" r="15" fill="#C62828" />
+  
+  <!-- Basil Leaf -->
+  <path d="M200 180C200 180 190 170 210 160C230 150 240 170 230 190C220 210 200 180 200 180Z" fill="#388E3C" />
+  
+  <!-- Crust Detail -->
+  <path d="M50 350C50 350 60 360 80 355C100 350 120 355 140 350C160 345 180 350 200 350C220 350 240 345 260 350C280 355 300 350 320 355C340 360 350 350 350 350" stroke="#E5A14D" stroke-width="5" stroke-linecap="round" />
+</svg>

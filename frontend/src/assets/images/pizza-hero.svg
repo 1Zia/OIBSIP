@@ -1,0 +1,44 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pizza Base -->
+  <ellipse cx="400" cy="300" rx="300" ry="280" fill="#FFC278" />
+  <ellipse cx="400" cy="300" rx="270" ry="250" fill="#FFDFB0" />
+  
+  <!-- Pizza Crust Texture -->
+  <path d="M130 300C130 180 250 100 400 100C550 100 670 180 670 300" stroke="#E5A14D" stroke-width="8" stroke-linecap="round" />
+  
+  <!-- Pizza Sauce -->
+  <ellipse cx="400" cy="300" rx="250" ry="230" fill="#E53935" />
+  
+  <!-- Pizza Cheese -->
+  <ellipse cx="400" cy="300" rx="240" ry="220" fill="#FFF59D" />
+  
+  <!-- Pepperoni Slices -->
+  <circle cx="300" cy="200" r="25" fill="#C62828" />
+  <circle cx="500" cy="200" r="25" fill="#C62828" />
+  <circle cx="250" cy="300" r="25" fill="#C62828" />
+  <circle cx="400" cy="250" r="25" fill="#C62828" />
+  <circle cx="550" cy="300" r="25" fill="#C62828" />
+  <circle cx="350" cy="380" r="25" fill="#C62828" />
+  <circle cx="450" cy="380" r="25" fill="#C62828" />
+  <circle cx="300" cy="450" r="25" fill="#C62828" />
+  <circle cx="500" cy="450" r="25" fill="#C62828" />
+  
+  <!-- Basil Leaves -->
+  <path d="M320 230C320 230 310 210 330 200C350 190 360 210 350 230C340 250 320 230 320 230Z" fill="#388E3C" />
+  <path d="M480 350C480 350 470 330 490 320C510 310 520 330 510 350C500 370 480 350 480 350Z" fill="#388E3C" />
+  <path d="M380 420C380 420 370 400 390 390C410 380 420 400 410 420C400 440 380 420 380 420Z" fill="#388E3C" />
+  
+  <!-- Mushroom Slices -->
+  <ellipse cx="350" cy="300" rx="20" ry="15" fill="#BCAAA4" />
+  <ellipse cx="450" cy="300" rx="20" ry="15" fill="#BCAAA4" />
+  <ellipse cx="400" cy="350" rx="20" ry="15" fill="#BCAAA4" />
+  
+  <!-- Bell Pepper Pieces -->
+  <path d="M280 350C280 350 270 330 290 320C310 310 320 330 310 350C300 370 280 350 280 350Z" fill="#7CB342" />
+  <path d="M520 250C520 250 510 230 530 220C550 210 560 230 550 250C540 270 520 250 520 250Z" fill="#7CB342" />
+  
+  <!-- Steam Effect -->
+  <path d="M350 100C350 100 340 80 360 70C380 60 390 80 380 100" stroke="#EEEEEE" stroke-width="3" stroke-linecap="round" />
+  <path d="M400 90C400 90 390 70 410 60C430 50 440 70 430 90" stroke="#EEEEEE" stroke-width="3" stroke-linecap="round" />
+  <path d="M450 100C450 100 440 80 460 70C480 60 490 80 480 100" stroke="#EEEEEE" stroke-width="3" stroke-linecap="round" />
+</svg>
